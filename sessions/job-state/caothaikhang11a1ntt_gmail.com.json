@@ -1,0 +1,21 @@
+{
+  "days": {
+    "2025-12-12": {
+      "doneOfferIds": [],
+      "accountCompleted": true,
+      "accountMeta": {
+        "completedAt": "2025-12-12T06:43:42.444Z",
+        "totalCollected": 0,
+        "banned": false,
+        "errors": 2
+      }
+    },
+    "12/12/2025": {
+      "doneOfferIds": [
+        "Global_DailySet_20251212_Child1",
+        "Global_DailySet_20251212_Child2",
+        "Global_DailySet_20251212_Child3"
+      ]
+    }
+  }
+}

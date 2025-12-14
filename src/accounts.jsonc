@@ -1,0 +1,19 @@
+{
+  "accounts": [
+    {
+      "enabled": true,
+      "email": "caothaikhang11a1ntt@gmail.com",
+      "password": "Khag12344@",
+      "totp": "",
+      "recoveryEmail": "qqspeedsmobile@gmail.com",
+      "phoneNumber": "",
+      "proxy": {
+        "proxyAxios": false,
+        "url": "",
+        "port": 0,
+        "username": "",
+        "password": ""
+      }
+    }  
+]
+}
